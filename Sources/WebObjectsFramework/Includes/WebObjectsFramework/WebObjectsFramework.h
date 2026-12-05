@@ -20,5 +20,6 @@
 #define WEB_OBJECTS_FRAMEWORK_H
 
 #import <WebObjectsFramework/RequestAndResponseTypes/WebObjectsRequestMethod.h>
+#import <WebObjectsFramework/RequestAndResponseTypes/WebObjectsResponseStatusCode.h>
 
 #endif
