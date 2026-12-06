@@ -33,6 +33,7 @@ C_ASSUME_NONNULL_BEGIN
  *
  * - ``WebObjectsResponseStatusCodeBadRequest``
  * - ``WebObjectsResponseStatusCodeContentTooLarge``
+ * - ``WebObjectsResponseStatusCodeExpectationFailed``
  *
  * ### Server error responses
  *
@@ -53,6 +54,13 @@ typedef FOUNDATION_ENUM(CInteger, WebObjectsResponseStatusCode) {
    * The request is larger than the server is willing or able to process.
    */
   WebObjectsResponseStatusCodeContentTooLarge = 413,
+
+  /**
+   * 417 Expectation Failed
+   *
+   * The server cannot meet the requirements of the Expect request-header field.
+   */
+  WebObjectsResponseStatusCodeExpectationFailed = 417,
 
   /**
    * 501 Not Implemented
