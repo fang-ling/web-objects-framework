@@ -41,6 +41,7 @@ C_ASSUME_NONNULL_BEGIN
  *
  * ### Server error responses
  *
+ * - ``WebObjectsResponseStatusCodeInternalServerError``
  * - ``WebObjectsResponseStatusCodeNotImplemented``
  * - ``WebObjectsResponseStatusCodeHTTPVersionNotSupported``
  * - ``WebObjectsResponseStatusCodeNetworkAuthenticationRequired``
@@ -74,6 +75,13 @@ typedef FOUNDATION_ENUM(CInteger, WebObjectsResponseStatusCode) {
    * The server cannot meet the requirements of the Expect request-header field.
    */
   WebObjectsResponseStatusCodeExpectationFailed = 417,
+
+  /**
+   * 500 Internal Server Error
+   *
+   * A generic error message, given when an unexpected condition was encountered and no more specific message is suitable.
+   */
+  WebObjectsResponseStatusCodeInternalServerError = 500,
 
   /**
    * 501 Not Implemented
