@@ -27,19 +27,21 @@ DOCC=$([[ "$(uname -s)" == "Darwin" ]] && echo "xcrun docc" || echo "docc")
 
 FRAMEWORK_NAME="WebObjectsFramework"
 HEADERS=(
+  Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/RequestAndResponseTypes/WebObjectsHeaderFieldName.h
   Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/RequestAndResponseTypes/WebObjectsRequestMethod.h
   Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/RequestAndResponseTypes/WebObjectsResponseStatusCode.h
 )
 
-clang                                                              \
-    -extract-api                                                   \
-    --product-name=$FRAMEWORK_NAME                                 \
-    -o $SYMBOLS_FOLDER/$FRAMEWORK_NAME.symbols.json                \
-    -x objective-c-header                                          \
-    "${HEADERS[@]}"                                                \
-    -ISources/$FRAMEWORK_NAME/Includes                             \
-    -I../c-framework/Sources/CFramework/Includes                   \
-    -I../foundation-framework/Sources/FoundationFramework/Includes \
+clang                                                               \
+    -extract-api                                                    \
+    --product-name=$FRAMEWORK_NAME                                  \
+    -o $SYMBOLS_FOLDER/$FRAMEWORK_NAME.symbols.json                 \
+    -x objective-c-header                                           \
+    "${HEADERS[@]}"                                                 \
+    -ISources/$FRAMEWORK_NAME/Includes                              \
+    -I../c-framework/Sources/CFramework/Includes                    \
+    -I../foundation-framework/Sources/FoundationFramework/Includes  \
+    -I../objective-c-framework/Sources/ObjectiveCFramework/Includes \
     -I.
 
 if [[ "$(uname -s)" == "Darwin" ]]; then
