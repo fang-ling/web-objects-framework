@@ -35,6 +35,10 @@ C_ASSUME_NONNULL_BEGIN
  * - ``WebObjectsResponseStatusCodeNoContent``
  * - ``WebObjectsResponseStatusCodeResetContent``
  *
+ * ### Redirection messages
+ *
+ * - ``WebObjectsResponseStatusCodeNotModified``
+ *
  * ### Client error responses
  *
  * - ``WebObjectsResponseStatusCodeBadRequest``
@@ -70,6 +74,14 @@ typedef FOUNDATION_ENUM(CInteger, WebObjectsResponseStatusCode) {
    * The server successfully processed the request, asks that the requester reset its document view, and is not returning any content.
    */
   WebObjectsResponseStatusCodeResetContent = 205,
+
+  /**
+   * 304 Not Modified
+   *
+   * Indicates that the resource has not been modified since the version specified by the request headers If-Modified-Since or If-None-Match. In such case, there is no need to retransmit the resource
+   * since the client still has a previously-downloaded copy.
+   */
+  WebObjectsResponseStatusCodeNotModified = 304,
 
   /**
    * 400 Bad Request
