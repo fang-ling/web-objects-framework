@@ -32,6 +32,7 @@ C_ASSUME_NONNULL_BEGIN
  * ### Successful responses
  *
  * - ``WebObjectsResponseStatusCodeOK``
+ * - ``WebObjectsResponseStatusCodeNoContent``
  *
  * ### Client error responses
  *
@@ -54,6 +55,13 @@ typedef FOUNDATION_ENUM(CInteger, WebObjectsResponseStatusCode) {
    * resource. In a POST request, the response will contain an entity describing or containing the result of the action.
    */
   WebObjectsResponseStatusCodeOK = 200,
+
+  /**
+   * 204 No Content
+   *
+   * The server successfully processed the request, and is not returning any content.
+   */
+  WebObjectsResponseStatusCodeNoContent = 204,
 
   /**
    * 400 Bad Request
