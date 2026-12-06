@@ -43,6 +43,7 @@ C_ASSUME_NONNULL_BEGIN
  *
  * - ``WebObjectsResponseStatusCodeNotImplemented``
  * - ``WebObjectsResponseStatusCodeHTTPVersionNotSupported``
+ * - ``WebObjectsResponseStatusCodeNetworkAuthenticationRequired``
  */
 typedef FOUNDATION_ENUM(CInteger, WebObjectsResponseStatusCode) {
   /**
@@ -86,7 +87,15 @@ typedef FOUNDATION_ENUM(CInteger, WebObjectsResponseStatusCode) {
    *
    * The HTTP version used in the request is not supported by the server.
    */
-  WebObjectsResponseStatusCodeHTTPVersionNotSupported = 505
+  WebObjectsResponseStatusCodeHTTPVersionNotSupported = 505,
+
+  /**
+   * 511 Network Authentication Required
+   *
+   * The client needs to authenticate to gain network access. Intended for use by intercepting proxies used to control access to the network (e.g., "captive portals" used to require agreement to
+   * Terms of Service before granting full Internet access via a Wi-Fi hotspot).
+   */
+  WebObjectsResponseStatusCodeNetworkAuthenticationRequired = 511
 };
 
 C_ASSUME_NONNULL_END
