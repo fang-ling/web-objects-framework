@@ -35,6 +35,7 @@ C_ASSUME_NONNULL_BEGIN
  *
  * ### Server error responses
  *
+ * - ``WebObjectsResponseStatusCodeNotImplemented``
  * - ``WebObjectsResponseStatusCodeHTTPVersionNotSupported``
  */
 typedef FOUNDATION_ENUM(CInteger, WebObjectsResponseStatusCode) {
@@ -44,6 +45,13 @@ typedef FOUNDATION_ENUM(CInteger, WebObjectsResponseStatusCode) {
    * The server cannot or will not process the request due to an apparent client error (e.g., malformed request syntax, size too large, invalid request message framing, or deceptive request routing).
    */
   WebObjectsResponseStatusCodeBadRequest = 400,
+
+  /**
+   * 501 Not Implemented
+   *
+   * The server either does not recognize the request method, or it lacks the ability to fulfill the request. Usually this implies future availability (e.g., a new feature of a web-service API).
+   */
+  WebObjectsResponseStatusCodeNotImplemented = 501,
 
   /**
    * 505 HTTP Version Not Supported
