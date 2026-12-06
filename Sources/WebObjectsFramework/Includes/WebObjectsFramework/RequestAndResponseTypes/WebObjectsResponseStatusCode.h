@@ -29,11 +29,22 @@ C_ASSUME_NONNULL_BEGIN
  *
  * ## Topics
  *
+ * ### Client error responses
+ *
+ * - ``WebObjectsResponseStatusCodeBadRequest``
+ *
  * ### Server error responses
  *
  * - ``WebObjectsResponseStatusCodeHTTPVersionNotSupported``
  */
 typedef FOUNDATION_ENUM(CInteger, WebObjectsResponseStatusCode) {
+  /**
+   * 400 Bad Request
+   *
+   * The server cannot or will not process the request due to an apparent client error (e.g., malformed request syntax, size too large, invalid request message framing, or deceptive request routing).
+   */
+  WebObjectsResponseStatusCodeBadRequest = 400,
+
   /**
    * 505 HTTP Version Not Supported
    *
