@@ -32,6 +32,7 @@ C_ASSUME_NONNULL_BEGIN
  * ### Client error responses
  *
  * - ``WebObjectsResponseStatusCodeBadRequest``
+ * - ``WebObjectsResponseStatusCodeContentTooLarge``
  *
  * ### Server error responses
  *
@@ -45,6 +46,13 @@ typedef FOUNDATION_ENUM(CInteger, WebObjectsResponseStatusCode) {
    * The server cannot or will not process the request due to an apparent client error (e.g., malformed request syntax, size too large, invalid request message framing, or deceptive request routing).
    */
   WebObjectsResponseStatusCodeBadRequest = 400,
+
+  /**
+   * 413 Content Too Large
+   *
+   * The request is larger than the server is willing or able to process.
+   */
+  WebObjectsResponseStatusCodeContentTooLarge = 413,
 
   /**
    * 501 Not Implemented
