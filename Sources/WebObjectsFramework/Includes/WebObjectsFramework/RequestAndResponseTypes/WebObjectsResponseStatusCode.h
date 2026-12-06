@@ -29,6 +29,10 @@ C_ASSUME_NONNULL_BEGIN
  *
  * ## Topics
  *
+ * ### Successful responses
+ *
+ * - ``WebObjectsResponseStatusCodeOK``
+ *
  * ### Client error responses
  *
  * - ``WebObjectsResponseStatusCodeBadRequest``
@@ -41,6 +45,14 @@ C_ASSUME_NONNULL_BEGIN
  * - ``WebObjectsResponseStatusCodeHTTPVersionNotSupported``
  */
 typedef FOUNDATION_ENUM(CInteger, WebObjectsResponseStatusCode) {
+  /**
+   * 200 OK
+   *
+   * Standard response for successful HTTP requests. The actual response will depend on the request method used. In a GET request, the response will contain an entity corresponding to the requested
+   * resource. In a POST request, the response will contain an entity describing or containing the result of the action.
+   */
+  WebObjectsResponseStatusCodeOK = 200,
+
   /**
    * 400 Bad Request
    *
