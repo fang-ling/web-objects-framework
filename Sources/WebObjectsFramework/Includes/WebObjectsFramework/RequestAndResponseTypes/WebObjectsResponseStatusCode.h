@@ -33,6 +33,7 @@ C_ASSUME_NONNULL_BEGIN
  *
  * - ``WebObjectsResponseStatusCodeOK``
  * - ``WebObjectsResponseStatusCodeNoContent``
+ * - ``WebObjectsResponseStatusCodeResetContent``
  *
  * ### Client error responses
  *
@@ -62,6 +63,13 @@ typedef FOUNDATION_ENUM(CInteger, WebObjectsResponseStatusCode) {
    * The server successfully processed the request, and is not returning any content.
    */
   WebObjectsResponseStatusCodeNoContent = 204,
+
+  /**
+   * 205 Reset Content
+   *
+   * The server successfully processed the request, asks that the requester reset its document view, and is not returning any content.
+   */
+  WebObjectsResponseStatusCodeResetContent = 205,
 
   /**
    * 400 Bad Request
