@@ -34,6 +34,8 @@ static WebObjectsResponseStatus* __WebObjectsResponseStatusContentTooLarge = nau
 
 static WebObjectsResponseStatus* __WebObjectsResponseStatusExpectationFailed = naught;
 
+static WebObjectsResponseStatus* __WebObjectsResponseStatusRequestHeaderFieldsTooLarge = naught;
+
 @interface WebObjectsResponseStatus ()
 
 @property (nonatomic, assign, readwrite) WebObjectsResponseStatusCode code;
@@ -66,6 +68,10 @@ static WebObjectsResponseStatus* __WebObjectsResponseStatusExpectationFailed = n
 
 + (WebObjectsResponseStatus*)expectationFailed {
   return __WebObjectsResponseStatusExpectationFailed;
+}
+
++ (WebObjectsResponseStatus*)requestHeaderFieldsTooLarge {
+  return __WebObjectsResponseStatusRequestHeaderFieldsTooLarge;
 }
 
 + (CBoolean)__isValidReasonPhrase:(FoundationString*)reasonPhrase OBJECTIVE_C_DIRECT_METHOD {
@@ -132,6 +138,8 @@ static WebObjectsResponseStatus* __WebObjectsResponseStatusExpectationFailed = n
                                                                                 reasonPhrase:WebObjectsResponseStatusReasonPhraseContentTooLarge];
   __WebObjectsResponseStatusExpectationFailed = [[WebObjectsResponseStatus alloc] initWithCode:WebObjectsResponseStatusCodeExpectationFailed
                                                                                   reasonPhrase:WebObjectsResponseStatusReasonPhraseExpectationFailed];
+  __WebObjectsResponseStatusRequestHeaderFieldsTooLarge = [[WebObjectsResponseStatus alloc] initWithCode:WebObjectsResponseStatusCodeRequestHeaderFieldsTooLarge
+                                                                                            reasonPhrase:WebObjectsResponseStatusReasonPhraseRequestHeaderFieldsTooLarge];
 }
 
 - (WebObjectsResponseStatusKind)kind {
