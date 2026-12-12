@@ -51,6 +51,7 @@ C_ASSUME_NONNULL_BEGIN
  * ### Server error responses
  *
  * - ``internalServerError``
+ * - ``notImplemented``
  *
  * ### Creating a response status
  *
@@ -122,6 +123,13 @@ C_ASSUME_NONNULL_BEGIN
  * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
  */
 @property (class, nonatomic, strong, nonnull, readonly) WebObjectsResponseStatus* internalServerError;
+
+/**
+ * 501 Not Implemented
+ *
+ * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
+ */
+@property (class, nonatomic, strong, nonnull, readonly) WebObjectsResponseStatus* notImplemented;
 
 /**
  * The 3-digit status code.

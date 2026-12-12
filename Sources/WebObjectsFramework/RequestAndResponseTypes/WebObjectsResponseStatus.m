@@ -38,6 +38,8 @@ static WebObjectsResponseStatus* __WebObjectsResponseStatusRequestHeaderFieldsTo
 
 static WebObjectsResponseStatus* __WebObjectsResponseStatusInternalServerError = naught;
 
+static WebObjectsResponseStatus* __WebObjectsResponseStatusNotImplemented = naught;
+
 @interface WebObjectsResponseStatus ()
 
 @property (nonatomic, assign, readwrite) WebObjectsResponseStatusCode code;
@@ -78,6 +80,10 @@ static WebObjectsResponseStatus* __WebObjectsResponseStatusInternalServerError =
 
 + (WebObjectsResponseStatus*)internalServerError {
   return __WebObjectsResponseStatusInternalServerError;
+}
+
++ (WebObjectsResponseStatus*)notImplemented {
+  return __WebObjectsResponseStatusNotImplemented;
 }
 
 + (CBoolean)__isValidReasonPhrase:(FoundationString*)reasonPhrase OBJECTIVE_C_DIRECT_METHOD {
@@ -148,6 +154,7 @@ static WebObjectsResponseStatus* __WebObjectsResponseStatusInternalServerError =
                                                                                             reasonPhrase:WebObjectsResponseStatusReasonPhraseRequestHeaderFieldsTooLarge];
   __WebObjectsResponseStatusInternalServerError = [[WebObjectsResponseStatus alloc] initWithCode:WebObjectsResponseStatusCodeInternalServerError
                                                                                     reasonPhrase:WebObjectsResponseStatusReasonPhraseInternalServerError];
+  __WebObjectsResponseStatusNotImplemented = [[WebObjectsResponseStatus alloc] initWithCode:WebObjectsResponseStatusCodeNotImplemented reasonPhrase:WebObjectsResponseStatusReasonPhraseNotImplemented];
 }
 
 - (WebObjectsResponseStatusKind)kind {
