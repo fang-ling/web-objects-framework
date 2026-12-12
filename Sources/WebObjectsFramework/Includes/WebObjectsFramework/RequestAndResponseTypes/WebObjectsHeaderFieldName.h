@@ -29,6 +29,12 @@ C_ASSUME_NONNULL_BEGIN
  * A case-insensitive but case-preserving ASCII string with an allowed character set defined in RFC 9110.
  *
  * Common field names are provided as convenience class properties, and for custom field names, it is recommended to extend the this class with new class members.
+ *
+ * ## Topics
+ *
+ * ### Standard header fields
+ *
+ * - ``date``
  */
 @interface WebObjectsHeaderFieldName: ObjectiveCObject
 
@@ -38,6 +44,13 @@ C_ASSUME_NONNULL_BEGIN
  * See https://www.rfc-editor.org/rfc/rfc6265.html.
  */
 @property (class, nonatomic, strong, nonnull, readonly) WebObjectsHeaderFieldName* cookie;
+
+/**
+ * The date and time that the message was sent (in "HTTP-date" format as defined by RFC 9110).
+ *
+ * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
+ */
+@property (class, nonatomic, strong, nonnull, readonly) WebObjectsHeaderFieldName* date;
 
 /**
  * The lowercased canonical name of the field used for hashing and comparison.

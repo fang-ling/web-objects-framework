@@ -24,6 +24,8 @@ C_ASSUME_NONNULL_BEGIN
 
 static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameCookie = naught;
 
+static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameDate = naught;
+
 @interface WebObjectsHeaderFieldName ()
 
 @property (nonatomic, copy, nonnull, readwrite) FoundationString* canonicalName;
@@ -38,8 +40,13 @@ static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameCookie = naught;
   return __WebObjectsHeaderFieldNameCookie;
 }
 
++ (WebObjectsHeaderFieldName*)date {
+  return __WebObjectsHeaderFieldNameDate;
+}
+
 + (void)initialize {
   __WebObjectsHeaderFieldNameCookie = [[WebObjectsHeaderFieldName alloc] __initWithRawName:@"Cookie" canonicalName:@"cookie"];
+  __WebObjectsHeaderFieldNameDate = [[WebObjectsHeaderFieldName alloc] __initWithRawName:@"Date" canonicalName:@"date"];
 }
 
 - (instancetype)__initWithRawName:(FoundationString*)rawName canonicalName:(FoundationString*)canonicalName OBJECTIVE_C_DIRECT_METHOD {
