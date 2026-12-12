@@ -42,6 +42,7 @@ C_ASSUME_NONNULL_BEGIN
  * ### Client error responses
  *
  * - ``WebObjectsResponseStatusCodeBadRequest``
+ * - ``WebObjectsResponseStatusCodeNotFound``
  * - ``WebObjectsResponseStatusCodeContentTooLarge``
  * - ``WebObjectsResponseStatusCodeExpectationFailed``
  * - ``WebObjectsResponseStatusCodeRequestHeaderFieldsTooLarge``
@@ -91,6 +92,13 @@ typedef FOUNDATION_ENUM(CInteger, WebObjectsResponseStatusCode) {
    * The server cannot or will not process the request due to an apparent client error (e.g., malformed request syntax, size too large, invalid request message framing, or deceptive request routing).
    */
   WebObjectsResponseStatusCodeBadRequest = 400,
+
+  /**
+   * 404 Not Found
+   *
+   * The requested resource could not be found but may be available in the future. Subsequent requests by the client are permissible.
+   */
+  WebObjectsResponseStatusCodeNotFound = 404,
 
   /**
    * 413 Content Too Large
