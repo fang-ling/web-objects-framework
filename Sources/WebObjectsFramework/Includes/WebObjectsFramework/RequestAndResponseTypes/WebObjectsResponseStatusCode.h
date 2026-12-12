@@ -43,6 +43,7 @@ C_ASSUME_NONNULL_BEGIN
  *
  * - ``WebObjectsResponseStatusCodeBadRequest``
  * - ``WebObjectsResponseStatusCodeNotFound``
+ * - ``WebObjectsResponseStatusCodeRequestTimeout``
  * - ``WebObjectsResponseStatusCodeContentTooLarge``
  * - ``WebObjectsResponseStatusCodeExpectationFailed``
  * - ``WebObjectsResponseStatusCodeRequestHeaderFieldsTooLarge``
@@ -99,6 +100,13 @@ typedef FOUNDATION_ENUM(CInteger, WebObjectsResponseStatusCode) {
    * The requested resource could not be found but may be available in the future. Subsequent requests by the client are permissible.
    */
   WebObjectsResponseStatusCodeNotFound = 404,
+
+  /**
+   * 408 Request Timeout
+   *
+   * The server timed out waiting for the request.
+   */
+  WebObjectsResponseStatusCodeRequestTimeout = 408,
 
   /**
    * 413 Content Too Large
