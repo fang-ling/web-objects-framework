@@ -28,6 +28,8 @@ static WebObjectsResponseStatus* __WebObjectsResponseStatusBadRequest = naught;
 
 static WebObjectsResponseStatus* __WebObjectsResponseStatusNotFound = naught;
 
+static WebObjectsResponseStatus* __WebObjectsResponseStatusRequestTimeout = naught;
+
 @interface WebObjectsResponseStatus ()
 
 @property (nonatomic, assign, readwrite) WebObjectsResponseStatusCode code;
@@ -48,6 +50,10 @@ static WebObjectsResponseStatus* __WebObjectsResponseStatusNotFound = naught;
 
 + (WebObjectsResponseStatus*)notFound {
   return __WebObjectsResponseStatusNotFound;
+}
+
++ (WebObjectsResponseStatus*)requestTimeout {
+  return __WebObjectsResponseStatusRequestTimeout;
 }
 
 + (CBoolean)__isValidReasonPhrase:(FoundationString*)reasonPhrase OBJECTIVE_C_DIRECT_METHOD {
@@ -109,6 +115,7 @@ static WebObjectsResponseStatus* __WebObjectsResponseStatusNotFound = naught;
   __WebObjectsResponseStatusOK = [[WebObjectsResponseStatus alloc] initWithCode:WebObjectsResponseStatusCodeOK reasonPhrase:WebObjectsResponseStatusReasonPhraseOK];
   __WebObjectsResponseStatusBadRequest = [[WebObjectsResponseStatus alloc] initWithCode:WebObjectsResponseStatusCodeBadRequest reasonPhrase:WebObjectsResponseStatusReasonPhraseBadRequest];
   __WebObjectsResponseStatusNotFound = [[WebObjectsResponseStatus alloc] initWithCode:WebObjectsResponseStatusCodeNotFound reasonPhrase:WebObjectsResponseStatusReasonPhraseNotFound];
+  __WebObjectsResponseStatusRequestTimeout = [[WebObjectsResponseStatus alloc] initWithCode:WebObjectsResponseStatusCodeRequestTimeout reasonPhrase:WebObjectsResponseStatusReasonPhraseRequestTimeout];
 }
 
 - (WebObjectsResponseStatusKind)kind {
