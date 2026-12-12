@@ -38,4 +38,6 @@ WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseI
 
 WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseNotImplemented = @"Not Implemented";
 
+WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseServiceUnavailable = @"Service Unavailable";
+
 C_ASSUME_NONNULL_END

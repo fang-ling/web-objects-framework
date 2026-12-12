@@ -48,6 +48,7 @@ C_ASSUME_NONNULL_BEGIN
  *
  * - ``WebObjectsResponseStatusReasonPhraseInternalServerError``
  * - ``WebObjectsResponseStatusReasonPhraseNotImplemented``
+ * - ``WebObjectsResponseStatusReasonPhraseServiceUnavailable``
  */
 typedef FoundationString* WebObjectsResponseStatusReasonPhrase FOUNDATION_TYPED_ENUM;
 
@@ -113,6 +114,13 @@ extern WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReason
  * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
  */
 extern WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseNotImplemented;
+
+/**
+ * 503 Service Unavailable
+ *
+ * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
+ */
+extern WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseServiceUnavailable;
 
 C_ASSUME_NONNULL_END
 
