@@ -34,4 +34,6 @@ WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseE
 
 WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseRequestHeaderFieldsTooLarge = @"Request Header Fields Too Large";
 
+WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseInternalServerError = @"Internal Server Error";
+
 C_ASSUME_NONNULL_END

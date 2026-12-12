@@ -43,6 +43,10 @@ C_ASSUME_NONNULL_BEGIN
  * - ``WebObjectsResponseStatusReasonPhraseContentTooLarge``
  * - ``WebObjectsResponseStatusReasonPhraseExpectationFailed``
  * - ``WebObjectsResponseStatusReasonPhraseRequestHeaderFieldsTooLarge``
+ *
+ * ### Server error responses
+ *
+ * - ``WebObjectsResponseStatusReasonPhraseInternalServerError``
  */
 typedef FoundationString* WebObjectsResponseStatusReasonPhrase FOUNDATION_TYPED_ENUM;
 
@@ -94,6 +98,13 @@ extern WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReason
  * See [RFC 6585](https://www.rfc-editor.org/rfc/rfc6585.html).
  */
 extern WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseRequestHeaderFieldsTooLarge;
+
+/**
+ * 500 Internal Server Error
+ *
+ * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
+ */
+extern WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseInternalServerError;
 
 C_ASSUME_NONNULL_END
 
