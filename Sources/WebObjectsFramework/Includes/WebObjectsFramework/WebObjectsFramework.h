@@ -29,5 +29,6 @@
 #import <WebObjectsFramework/RequestAndResponseTypes/WebObjectsResponseStatusReasonPhrase.h>
 
 #import <WebObjectsFramework/RequestsAndResponses/WebObjectsRequest.h>
+#import <WebObjectsFramework/RequestsAndResponses/WebObjectsResponse.h>
 
 #endif
