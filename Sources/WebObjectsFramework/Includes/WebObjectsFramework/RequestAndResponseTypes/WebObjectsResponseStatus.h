@@ -48,6 +48,10 @@ C_ASSUME_NONNULL_BEGIN
  * - ``expectationFailed``
  * - ``requestHeaderFieldsTooLarge``
  *
+ * ### Server error responses
+ *
+ * - ``internalServerError``
+ *
  * ### Creating a response status
  *
  * - ``initWithCode:reasonPhrase:``
@@ -111,6 +115,13 @@ C_ASSUME_NONNULL_BEGIN
  * See [RFC 6585](https://www.rfc-editor.org/rfc/rfc6585.html).
  */
 @property (class, nonatomic, strong, nonnull, readonly) WebObjectsResponseStatus* requestHeaderFieldsTooLarge;
+
+/**
+ * 500 Internal Server Error
+ *
+ * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
+ */
+@property (class, nonatomic, strong, nonnull, readonly) WebObjectsResponseStatus* internalServerError;
 
 /**
  * The 3-digit status code.
