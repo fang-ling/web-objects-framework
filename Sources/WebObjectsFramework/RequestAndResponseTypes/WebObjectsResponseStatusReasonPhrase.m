@@ -40,4 +40,6 @@ WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseN
 
 WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseServiceUnavailable = @"Service Unavailable";
 
+WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseHTTPVersionNotSupported = @"HTTP Version Not Supported";
+
 C_ASSUME_NONNULL_END

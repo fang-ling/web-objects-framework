@@ -49,6 +49,7 @@ C_ASSUME_NONNULL_BEGIN
  * - ``WebObjectsResponseStatusReasonPhraseInternalServerError``
  * - ``WebObjectsResponseStatusReasonPhraseNotImplemented``
  * - ``WebObjectsResponseStatusReasonPhraseServiceUnavailable``
+ * - ``WebObjectsResponseStatusReasonPhraseHTTPVersionNotSupported``
  */
 typedef FoundationString* WebObjectsResponseStatusReasonPhrase FOUNDATION_TYPED_ENUM;
 
@@ -121,6 +122,13 @@ extern WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReason
  * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
  */
 extern WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseServiceUnavailable;
+
+/**
+ * 505 HTTP Version Not Supported
+ *
+ * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
+ */
+extern WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseHTTPVersionNotSupported;
 
 C_ASSUME_NONNULL_END
 
