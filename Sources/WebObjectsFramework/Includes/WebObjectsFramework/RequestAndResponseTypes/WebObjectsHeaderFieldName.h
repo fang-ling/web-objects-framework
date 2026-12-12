@@ -35,6 +35,7 @@ C_ASSUME_NONNULL_BEGIN
  * ### Standard header field names
  *
  * - ``connection``
+ * - ``contentLength``
  * - ``date``
  * - ``trailer``
  * - ``transferEncoding``
@@ -49,6 +50,13 @@ C_ASSUME_NONNULL_BEGIN
  * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
  */
 @property (class, nonatomic, strong, nonnull, readonly) WebObjectsHeaderFieldName* connection;
+
+/**
+ * The length of the message body in octets (8-bit bytes).
+ *
+ * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
+ */
+@property (class, nonatomic, strong, nonnull, readonly) WebObjectsHeaderFieldName* contentLength;
 
 /**
  * An HTTP cookie previously sent by the server with Set-Cookie.
