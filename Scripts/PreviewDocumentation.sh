@@ -31,6 +31,7 @@ HEADERS=(
   Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/RequestAndResponseTypes/WebObjectsRequestMethod.h
   Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/RequestAndResponseTypes/WebObjectsResponseStatusCode.h
   Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/RequestAndResponseTypes/WebObjectsResponseStatusKind.h
+  Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/RequestAndResponseTypes/WebObjectsResponseStatusReasonPhrase.h
 )
 
 clang                                                               \
