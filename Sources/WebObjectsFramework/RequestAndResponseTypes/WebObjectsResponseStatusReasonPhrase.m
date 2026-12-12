@@ -26,4 +26,6 @@ WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseB
 
 WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseNotFound = @"Not Found";
 
+WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseRequestTimeout = @"Request Timeout";
+
 C_ASSUME_NONNULL_END

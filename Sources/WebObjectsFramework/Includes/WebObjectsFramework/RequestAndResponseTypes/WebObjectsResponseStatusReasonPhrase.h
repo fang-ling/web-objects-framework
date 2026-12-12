@@ -39,6 +39,7 @@ C_ASSUME_NONNULL_BEGIN
  *
  * - ``WebObjectsResponseStatusReasonPhraseBadRequest``
  * - ``WebObjectsResponseStatusReasonPhraseNotFound``
+ * - ``WebObjectsResponseStatusReasonPhraseRequestTimeout``
  */
 typedef FoundationString* WebObjectsResponseStatusReasonPhrase FOUNDATION_TYPED_ENUM;
 
@@ -62,6 +63,13 @@ extern WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReason
  * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
  */
 extern WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseNotFound;
+
+/**
+ * 408 Request Timeout
+ *
+ * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
+ */
+extern WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseRequestTimeout;
 
 C_ASSUME_NONNULL_END
 
