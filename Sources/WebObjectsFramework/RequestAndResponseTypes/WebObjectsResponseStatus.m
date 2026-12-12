@@ -30,6 +30,8 @@ static WebObjectsResponseStatus* __WebObjectsResponseStatusNotFound = naught;
 
 static WebObjectsResponseStatus* __WebObjectsResponseStatusRequestTimeout = naught;
 
+static WebObjectsResponseStatus* __WebObjectsResponseStatusContentTooLarge = naught;
+
 @interface WebObjectsResponseStatus ()
 
 @property (nonatomic, assign, readwrite) WebObjectsResponseStatusCode code;
@@ -54,6 +56,10 @@ static WebObjectsResponseStatus* __WebObjectsResponseStatusRequestTimeout = naug
 
 + (WebObjectsResponseStatus*)requestTimeout {
   return __WebObjectsResponseStatusRequestTimeout;
+}
+
++ (WebObjectsResponseStatus*)contentTooLarge {
+  return __WebObjectsResponseStatusContentTooLarge;
 }
 
 + (CBoolean)__isValidReasonPhrase:(FoundationString*)reasonPhrase OBJECTIVE_C_DIRECT_METHOD {
@@ -116,6 +122,8 @@ static WebObjectsResponseStatus* __WebObjectsResponseStatusRequestTimeout = naug
   __WebObjectsResponseStatusBadRequest = [[WebObjectsResponseStatus alloc] initWithCode:WebObjectsResponseStatusCodeBadRequest reasonPhrase:WebObjectsResponseStatusReasonPhraseBadRequest];
   __WebObjectsResponseStatusNotFound = [[WebObjectsResponseStatus alloc] initWithCode:WebObjectsResponseStatusCodeNotFound reasonPhrase:WebObjectsResponseStatusReasonPhraseNotFound];
   __WebObjectsResponseStatusRequestTimeout = [[WebObjectsResponseStatus alloc] initWithCode:WebObjectsResponseStatusCodeRequestTimeout reasonPhrase:WebObjectsResponseStatusReasonPhraseRequestTimeout];
+  __WebObjectsResponseStatusContentTooLarge = [[WebObjectsResponseStatus alloc] initWithCode:WebObjectsResponseStatusCodeContentTooLarge
+                                                                                reasonPhrase:WebObjectsResponseStatusReasonPhraseContentTooLarge];
 }
 
 - (WebObjectsResponseStatusKind)kind {
