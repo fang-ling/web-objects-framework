@@ -22,6 +22,8 @@
 
 C_ASSUME_NONNULL_BEGIN
 
+static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameConnection = naught;
+
 static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameCookie = naught;
 
 static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameDate = naught;
@@ -40,6 +42,10 @@ static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameTransferEncoding = 
 
 @implementation WebObjectsHeaderFieldName
 
++ (WebObjectsHeaderFieldName*)connection {
+  return __WebObjectsHeaderFieldNameConnection;
+}
+
 + (WebObjectsHeaderFieldName*)cookie {
   return __WebObjectsHeaderFieldNameCookie;
 }
@@ -57,6 +63,7 @@ static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameTransferEncoding = 
 }
 
 + (void)initialize {
+  __WebObjectsHeaderFieldNameConnection = [[WebObjectsHeaderFieldName alloc] __initWithRawName:@"Connection" canonicalName:@"connection"];
   __WebObjectsHeaderFieldNameCookie = [[WebObjectsHeaderFieldName alloc] __initWithRawName:@"Cookie" canonicalName:@"cookie"];
   __WebObjectsHeaderFieldNameDate = [[WebObjectsHeaderFieldName alloc] __initWithRawName:@"Date" canonicalName:@"date"];
   __WebObjectsHeaderFieldNameTrailer = [[WebObjectsHeaderFieldName alloc] __initWithRawName:@"Trailer" canonicalName:@"trailer"];

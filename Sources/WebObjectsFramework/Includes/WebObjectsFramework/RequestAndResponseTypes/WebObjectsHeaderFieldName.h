@@ -34,11 +34,21 @@ C_ASSUME_NONNULL_BEGIN
  *
  * ### Standard header field names
  *
+ * - ``connection``
  * - ``date``
  * - ``trailer``
  * - ``transferEncoding``
  */
 @interface WebObjectsHeaderFieldName: ObjectiveCObject
+
+/**
+ * Control options for the current connection and list of hop-by-hop response fields.
+ *
+ * Must not be used with HTTP/2.
+ *
+ * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
+ */
+@property (class, nonatomic, strong, nonnull, readonly) WebObjectsHeaderFieldName* connection;
 
 /**
  * An HTTP cookie previously sent by the server with Set-Cookie.
