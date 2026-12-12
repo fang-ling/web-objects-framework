@@ -36,6 +36,7 @@ C_ASSUME_NONNULL_BEGIN
  *
  * - ``date``
  * - ``trailer``
+ * - ``transferEncoding``
  */
 @interface WebObjectsHeaderFieldName: ObjectiveCObject
 
@@ -59,6 +60,15 @@ C_ASSUME_NONNULL_BEGIN
  * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
  */
 @property (class, nonatomic, strong, nonnull, readonly) WebObjectsHeaderFieldName* trailer;
+
+/**
+ * The form of encoding used to safely transfer the entity to the user.
+ *
+ * Must not be used with HTTP/2.
+ *
+ * See [RFC 9112](https://www.rfc-editor.org/rfc/rfc9112.html).
+ */
+@property (class, nonatomic, strong, nonnull, readonly) WebObjectsHeaderFieldName* transferEncoding;
 
 /**
  * The lowercased canonical name of the field used for hashing and comparison.

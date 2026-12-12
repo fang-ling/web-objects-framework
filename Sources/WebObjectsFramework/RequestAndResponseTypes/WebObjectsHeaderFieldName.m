@@ -28,6 +28,8 @@ static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameDate = naught;
 
 static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameTrailer = naught;
 
+static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameTransferEncoding = naught;
+
 @interface WebObjectsHeaderFieldName ()
 
 @property (nonatomic, copy, nonnull, readwrite) FoundationString* canonicalName;
@@ -50,10 +52,15 @@ static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameTrailer = naught;
   return __WebObjectsHeaderFieldNameTrailer;
 }
 
++ (WebObjectsHeaderFieldName*)transferEncoding {
+  return __WebObjectsHeaderFieldNameTransferEncoding;
+}
+
 + (void)initialize {
   __WebObjectsHeaderFieldNameCookie = [[WebObjectsHeaderFieldName alloc] __initWithRawName:@"Cookie" canonicalName:@"cookie"];
   __WebObjectsHeaderFieldNameDate = [[WebObjectsHeaderFieldName alloc] __initWithRawName:@"Date" canonicalName:@"date"];
   __WebObjectsHeaderFieldNameTrailer = [[WebObjectsHeaderFieldName alloc] __initWithRawName:@"Trailer" canonicalName:@"trailer"];
+  __WebObjectsHeaderFieldNameTransferEncoding = [[WebObjectsHeaderFieldName alloc] __initWithRawName:@"Transfer-Encoding" canonicalName:@"transfer-encoding"];
 }
 
 - (instancetype)__initWithRawName:(FoundationString*)rawName canonicalName:(FoundationString*)canonicalName OBJECTIVE_C_DIRECT_METHOD {
