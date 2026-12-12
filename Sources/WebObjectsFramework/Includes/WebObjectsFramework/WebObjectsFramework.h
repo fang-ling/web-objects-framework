@@ -21,6 +21,7 @@
 
 #import <WebObjectsFramework/RequestAndResponseTypes/WebObjectsHeaderField.h>
 #import <WebObjectsFramework/RequestAndResponseTypes/WebObjectsHeaderFieldName.h>
+#import <WebObjectsFramework/RequestAndResponseTypes/WebObjectsHeaderFields.h>
 #import <WebObjectsFramework/RequestAndResponseTypes/WebObjectsRequestMethod.h>
 #import <WebObjectsFramework/RequestAndResponseTypes/WebObjectsResponseStatus.h>
 #import <WebObjectsFramework/RequestAndResponseTypes/WebObjectsResponseStatusCode.h>
