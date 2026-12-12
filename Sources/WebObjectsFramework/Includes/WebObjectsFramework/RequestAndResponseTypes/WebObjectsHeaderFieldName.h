@@ -36,6 +36,7 @@ C_ASSUME_NONNULL_BEGIN
  *
  * - ``connection``
  * - ``contentLength``
+ * - ``contentType``
  * - ``date``
  * - ``trailer``
  * - ``transferEncoding``
@@ -57,6 +58,13 @@ C_ASSUME_NONNULL_BEGIN
  * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
  */
 @property (class, nonatomic, strong, nonnull, readonly) WebObjectsHeaderFieldName* contentLength;
+
+/**
+ * The Media type of the body of the message.
+ *
+ * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
+ */
+@property (class, nonatomic, strong, nonnull, readonly) WebObjectsHeaderFieldName* contentType;
 
 /**
  * An HTTP cookie previously sent by the server with Set-Cookie.
