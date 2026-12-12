@@ -30,4 +30,6 @@ WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseR
 
 WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseContentTooLarge = @"Content Too Large";
 
+WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseExpectationFailed = @"Expectation Failed";
+
 C_ASSUME_NONNULL_END

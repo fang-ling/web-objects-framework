@@ -41,6 +41,7 @@ C_ASSUME_NONNULL_BEGIN
  * - ``WebObjectsResponseStatusReasonPhraseNotFound``
  * - ``WebObjectsResponseStatusReasonPhraseRequestTimeout``
  * - ``WebObjectsResponseStatusReasonPhraseContentTooLarge``
+ * - ``WebObjectsResponseStatusReasonPhraseExpectationFailed``
  */
 typedef FoundationString* WebObjectsResponseStatusReasonPhrase FOUNDATION_TYPED_ENUM;
 
@@ -78,6 +79,13 @@ extern WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReason
  * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
  */
 extern WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseContentTooLarge;
+
+/**
+ * 417 Expectation Failed
+ *
+ * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
+ */
+extern WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseExpectationFailed;
 
 C_ASSUME_NONNULL_END
 
