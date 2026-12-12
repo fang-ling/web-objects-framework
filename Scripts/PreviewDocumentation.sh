@@ -27,6 +27,7 @@ DOCC=$([[ "$(uname -s)" == "Darwin" ]] && echo "xcrun docc" || echo "docc")
 
 FRAMEWORK_NAME="WebObjectsFramework"
 HEADERS=(
+  Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/RequestAndResponseTypes/WebObjectsHeaderField.h
   Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/RequestAndResponseTypes/WebObjectsHeaderFieldName.h
   Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/RequestAndResponseTypes/WebObjectsRequestMethod.h
   Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/RequestAndResponseTypes/WebObjectsResponseStatus.h
