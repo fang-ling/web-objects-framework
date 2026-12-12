@@ -44,6 +44,7 @@ C_ASSUME_NONNULL_BEGIN
  * - ``WebObjectsResponseStatusCodeBadRequest``
  * - ``WebObjectsResponseStatusCodeContentTooLarge``
  * - ``WebObjectsResponseStatusCodeExpectationFailed``
+ * - ``WebObjectsResponseStatusCodeRequestHeaderFieldsTooLarge``
  *
  * ### Server error responses
  *
@@ -104,6 +105,13 @@ typedef FOUNDATION_ENUM(CInteger, WebObjectsResponseStatusCode) {
    * The server cannot meet the requirements of the Expect request-header field.
    */
   WebObjectsResponseStatusCodeExpectationFailed = 417,
+
+  /**
+   * 431 Request Header Fields Too Large
+   *
+   * The server is unwilling to process the request because either an individual header field, or all the header fields collectively, are too large.
+   */
+  WebObjectsResponseStatusCodeRequestHeaderFieldsTooLarge = 431,
 
   /**
    * 500 Internal Server Error
