@@ -28,4 +28,6 @@ WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseN
 
 WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseRequestTimeout = @"Request Timeout";
 
+WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseContentTooLarge = @"Content Too Large";
+
 C_ASSUME_NONNULL_END
