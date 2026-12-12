@@ -32,6 +32,8 @@ static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameCookie = naught;
 
 static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameDate = naught;
 
+static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameServer = naught;
+
 static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameTrailer = naught;
 
 static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameTransferEncoding = naught;
@@ -66,6 +68,10 @@ static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameTransferEncoding = 
   return __WebObjectsHeaderFieldNameDate;
 }
 
++ (WebObjectsHeaderFieldName*)server {
+  return __WebObjectsHeaderFieldNameServer;
+}
+
 + (WebObjectsHeaderFieldName*)trailer {
   return __WebObjectsHeaderFieldNameTrailer;
 }
@@ -80,6 +86,7 @@ static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameTransferEncoding = 
   __WebObjectsHeaderFieldNameContentType = [[WebObjectsHeaderFieldName alloc] __initWithRawName:@"Content-Type" canonicalName:@"content-type"];
   __WebObjectsHeaderFieldNameCookie = [[WebObjectsHeaderFieldName alloc] __initWithRawName:@"Cookie" canonicalName:@"cookie"];
   __WebObjectsHeaderFieldNameDate = [[WebObjectsHeaderFieldName alloc] __initWithRawName:@"Date" canonicalName:@"date"];
+  __WebObjectsHeaderFieldNameServer = [[WebObjectsHeaderFieldName alloc] __initWithRawName:@"Server" canonicalName:@"server"];
   __WebObjectsHeaderFieldNameTrailer = [[WebObjectsHeaderFieldName alloc] __initWithRawName:@"Trailer" canonicalName:@"trailer"];
   __WebObjectsHeaderFieldNameTransferEncoding = [[WebObjectsHeaderFieldName alloc] __initWithRawName:@"Transfer-Encoding" canonicalName:@"transfer-encoding"];
 }

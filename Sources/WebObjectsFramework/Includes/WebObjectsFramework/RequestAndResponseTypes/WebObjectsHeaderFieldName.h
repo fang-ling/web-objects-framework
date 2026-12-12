@@ -39,6 +39,7 @@ C_ASSUME_NONNULL_BEGIN
  * - ``contentType``
  * - ``cookie``
  * - ``date``
+ * - ``server``
  * - ``trailer``
  * - ``transferEncoding``
  *
@@ -93,6 +94,13 @@ C_ASSUME_NONNULL_BEGIN
  * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
  */
 @property (class, nonatomic, strong, nonnull, readonly) WebObjectsHeaderFieldName* date;
+
+/**
+ * A name for the server.
+ *
+ * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
+ */
+@property (class, nonatomic, strong, nonnull, readonly) WebObjectsHeaderFieldName* server;
 
 /**
  * The Trailer general field value indicates that the given set of header fields is present in the trailer of a message encoded with chunked transfer coding.
