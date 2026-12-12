@@ -35,6 +35,10 @@ C_ASSUME_NONNULL_BEGIN
  *
  * ## Topics
  *
+ * ### Successful responses
+ *
+ * - ``OK``
+ *
  * ### Creating a response status
  *
  * - ``initWithCode:reasonPhrase:``
@@ -49,6 +53,13 @@ C_ASSUME_NONNULL_BEGIN
  * - ``WebObjectsResponseStatusReasonPhrase``
  */
 @interface WebObjectsResponseStatus: ObjectiveCObject
+
+/**
+ * 200 OK
+ *
+ * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
+ */
+@property (class, nonatomic, strong, nonnull, readonly) WebObjectsResponseStatus* OK;
 
 /**
  * The 3-digit status code.

@@ -22,6 +22,8 @@
 
 C_ASSUME_NONNULL_BEGIN
 
+static WebObjectsResponseStatus* __WebObjectsResponseStatusOK = naught;
+
 @interface WebObjectsResponseStatus ()
 
 @property (nonatomic, assign, readwrite) WebObjectsResponseStatusCode code;
@@ -31,6 +33,10 @@ C_ASSUME_NONNULL_BEGIN
 @end
 
 @implementation WebObjectsResponseStatus
+
++ (WebObjectsResponseStatus*)OK {
+  return __WebObjectsResponseStatusOK;
+}
 
 + (CBoolean)__isValidReasonPhrase:(FoundationString*)reasonPhrase OBJECTIVE_C_DIRECT_METHOD {
   for (let cursor = reasonPhrase.UTF8String; *cursor != '\0'; cursor += 1) {
@@ -85,6 +91,10 @@ C_ASSUME_NONNULL_BEGIN
 
     return legalizedReasonPhrase;
   }
+}
+
++ (void)initialize {
+  __WebObjectsResponseStatusOK = [[WebObjectsResponseStatus alloc] initWithCode:WebObjectsResponseStatusCodeOK reasonPhrase:WebObjectsResponseStatusReasonPhraseOK];
 }
 
 - (WebObjectsResponseStatusKind)kind {
