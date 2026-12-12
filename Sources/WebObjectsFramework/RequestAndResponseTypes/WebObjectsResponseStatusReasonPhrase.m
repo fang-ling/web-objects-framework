@@ -32,4 +32,6 @@ WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseC
 
 WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseExpectationFailed = @"Expectation Failed";
 
+WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseRequestHeaderFieldsTooLarge = @"Request Header Fields Too Large";
+
 C_ASSUME_NONNULL_END
