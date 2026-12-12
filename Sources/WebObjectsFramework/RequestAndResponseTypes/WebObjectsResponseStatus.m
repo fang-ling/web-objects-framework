@@ -40,6 +40,8 @@ static WebObjectsResponseStatus* __WebObjectsResponseStatusInternalServerError =
 
 static WebObjectsResponseStatus* __WebObjectsResponseStatusNotImplemented = naught;
 
+static WebObjectsResponseStatus* __WebObjectsResponseStatusServiceUnavailable = naught;
+
 @interface WebObjectsResponseStatus ()
 
 @property (nonatomic, assign, readwrite) WebObjectsResponseStatusCode code;
@@ -84,6 +86,10 @@ static WebObjectsResponseStatus* __WebObjectsResponseStatusNotImplemented = naug
 
 + (WebObjectsResponseStatus*)notImplemented {
   return __WebObjectsResponseStatusNotImplemented;
+}
+
++ (WebObjectsResponseStatus*)serviceUnavailable {
+  return __WebObjectsResponseStatusServiceUnavailable;
 }
 
 + (CBoolean)__isValidReasonPhrase:(FoundationString*)reasonPhrase OBJECTIVE_C_DIRECT_METHOD {
@@ -155,6 +161,8 @@ static WebObjectsResponseStatus* __WebObjectsResponseStatusNotImplemented = naug
   __WebObjectsResponseStatusInternalServerError = [[WebObjectsResponseStatus alloc] initWithCode:WebObjectsResponseStatusCodeInternalServerError
                                                                                     reasonPhrase:WebObjectsResponseStatusReasonPhraseInternalServerError];
   __WebObjectsResponseStatusNotImplemented = [[WebObjectsResponseStatus alloc] initWithCode:WebObjectsResponseStatusCodeNotImplemented reasonPhrase:WebObjectsResponseStatusReasonPhraseNotImplemented];
+  __WebObjectsResponseStatusServiceUnavailable = [[WebObjectsResponseStatus alloc] initWithCode:WebObjectsResponseStatusCodeServiceUnavailable
+                                                                                   reasonPhrase:WebObjectsResponseStatusReasonPhraseServiceUnavailable];
 }
 
 - (WebObjectsResponseStatusKind)kind {
