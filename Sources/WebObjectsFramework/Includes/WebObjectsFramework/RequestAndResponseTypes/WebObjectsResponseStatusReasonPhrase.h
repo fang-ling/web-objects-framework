@@ -47,6 +47,7 @@ C_ASSUME_NONNULL_BEGIN
  * ### Server error responses
  *
  * - ``WebObjectsResponseStatusReasonPhraseInternalServerError``
+ * - ``WebObjectsResponseStatusReasonPhraseNotImplemented``
  */
 typedef FoundationString* WebObjectsResponseStatusReasonPhrase FOUNDATION_TYPED_ENUM;
 
@@ -105,6 +106,13 @@ extern WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReason
  * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
  */
 extern WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseInternalServerError;
+
+/**
+ * 501 Not Implemented
+ *
+ * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
+ */
+extern WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseNotImplemented;
 
 C_ASSUME_NONNULL_END
 

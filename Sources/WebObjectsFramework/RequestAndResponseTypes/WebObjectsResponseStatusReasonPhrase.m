@@ -36,4 +36,6 @@ WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseR
 
 WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseInternalServerError = @"Internal Server Error";
 
+WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseNotImplemented = @"Not Implemented";
+
 C_ASSUME_NONNULL_END
