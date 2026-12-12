@@ -32,6 +32,8 @@ static WebObjectsResponseStatus* __WebObjectsResponseStatusRequestTimeout = naug
 
 static WebObjectsResponseStatus* __WebObjectsResponseStatusContentTooLarge = naught;
 
+static WebObjectsResponseStatus* __WebObjectsResponseStatusExpectationFailed = naught;
+
 @interface WebObjectsResponseStatus ()
 
 @property (nonatomic, assign, readwrite) WebObjectsResponseStatusCode code;
@@ -60,6 +62,10 @@ static WebObjectsResponseStatus* __WebObjectsResponseStatusContentTooLarge = nau
 
 + (WebObjectsResponseStatus*)contentTooLarge {
   return __WebObjectsResponseStatusContentTooLarge;
+}
+
++ (WebObjectsResponseStatus*)expectationFailed {
+  return __WebObjectsResponseStatusExpectationFailed;
 }
 
 + (CBoolean)__isValidReasonPhrase:(FoundationString*)reasonPhrase OBJECTIVE_C_DIRECT_METHOD {
@@ -124,6 +130,8 @@ static WebObjectsResponseStatus* __WebObjectsResponseStatusContentTooLarge = nau
   __WebObjectsResponseStatusRequestTimeout = [[WebObjectsResponseStatus alloc] initWithCode:WebObjectsResponseStatusCodeRequestTimeout reasonPhrase:WebObjectsResponseStatusReasonPhraseRequestTimeout];
   __WebObjectsResponseStatusContentTooLarge = [[WebObjectsResponseStatus alloc] initWithCode:WebObjectsResponseStatusCodeContentTooLarge
                                                                                 reasonPhrase:WebObjectsResponseStatusReasonPhraseContentTooLarge];
+  __WebObjectsResponseStatusExpectationFailed = [[WebObjectsResponseStatus alloc] initWithCode:WebObjectsResponseStatusCodeExpectationFailed
+                                                                                  reasonPhrase:WebObjectsResponseStatusReasonPhraseExpectationFailed];
 }
 
 - (WebObjectsResponseStatusKind)kind {
