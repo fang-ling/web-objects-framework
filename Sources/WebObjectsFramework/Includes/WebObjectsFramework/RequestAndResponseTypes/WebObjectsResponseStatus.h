@@ -1,0 +1,83 @@
+/*===----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------===*
+ *
+ *  WebObjectsResponseStatus.h
+ *  web-objects-framework
+ *
+ *  Created by Fang Ling on 2026/12/12.
+ *
+ *  This source file is part of the WebObjectsFramework open source project
+ *
+ *  Copyright (c) 2026 Fang Ling <fangling@fangl.ing>
+ *  Licensed under Apache License v2.0
+ *
+ *  See LICENSE for license information
+ *
+ *  SPDX-License-Identifier: Apache-2.0
+ *
+ *===----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------===*/
+
+#ifndef WEB_OBJECTS_RESPONSE_STATUS_H
+#define WEB_OBJECTS_RESPONSE_STATUS_H
+
+#import <WebObjectsFramework/RequestAndResponseTypes/WebObjectsResponseStatusCode.h>
+#import <WebObjectsFramework/RequestAndResponseTypes/WebObjectsResponseStatusKind.h>
+#import <WebObjectsFramework/RequestAndResponseTypes/WebObjectsResponseStatusReasonPhrase.h>
+
+#import <CFramework/CFramework.h>
+#import <ObjectiveCFramework/ObjectiveCFramework.h>
+
+C_ASSUME_NONNULL_BEGIN
+
+/**
+ * The response status consisting of a 3-digit status code and a reason phrase.
+ *
+ * The reason phrase is ignored by modern HTTP versions.
+ *
+ * ## Topics
+ *
+ * ### Creating a response status
+ *
+ * - ``initWithCode:reasonPhrase:``
+ *
+ * ### Inspecting a response status
+ *
+ * - ``code``
+ * - ``WebObjectsResponseStatusCode``
+ * - ``kind``
+ * - ``WebObjectsResponseStatusKind``
+ * - ``reasonPhrase``
+ * - ``WebObjectsResponseStatusReasonPhrase``
+ */
+@interface WebObjectsResponseStatus: ObjectiveCObject
+
+/**
+ * The 3-digit status code.
+ */
+@property (nonatomic, assign, readonly) WebObjectsResponseStatusCode code;
+
+/**
+ * The kind of the status code.
+ */
+@property (nonatomic, assign, readonly) WebObjectsResponseStatusKind kind;
+
+/**
+ * The reason phrase.
+ *
+ * ISO Latin 1 encoding should be used to serialize and deserialize this string.
+ */
+@property (nonatomic, copy, nonnull, readonly) WebObjectsResponseStatusReasonPhrase reasonPhrase;
+
+/**
+ * Creates a custom response status from a code and a reason phrase.
+ *
+ * - Parameters:
+ *   - code: The status code.
+ *   - reasonPhrase: The reason phrase. Invalid characters, including any characters not representable in ISO Latin 1 encoding, are converted into space characters.
+ */
+- (instancetype)initWithCode:(WebObjectsResponseStatusCode)code reasonPhrase:(WebObjectsResponseStatusReasonPhrase)reasonPhrase;
+
+@end
+
+C_ASSUME_NONNULL_END
+
+#endif
