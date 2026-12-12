@@ -24,6 +24,8 @@ C_ASSUME_NONNULL_BEGIN
 
 static WebObjectsResponseStatus* __WebObjectsResponseStatusOK = naught;
 
+static WebObjectsResponseStatus* __WebObjectsResponseStatusBadRequest = naught;
+
 @interface WebObjectsResponseStatus ()
 
 @property (nonatomic, assign, readwrite) WebObjectsResponseStatusCode code;
@@ -36,6 +38,10 @@ static WebObjectsResponseStatus* __WebObjectsResponseStatusOK = naught;
 
 + (WebObjectsResponseStatus*)OK {
   return __WebObjectsResponseStatusOK;
+}
+
++ (WebObjectsResponseStatus*)badRequest {
+  return __WebObjectsResponseStatusBadRequest;
 }
 
 + (CBoolean)__isValidReasonPhrase:(FoundationString*)reasonPhrase OBJECTIVE_C_DIRECT_METHOD {
@@ -95,6 +101,7 @@ static WebObjectsResponseStatus* __WebObjectsResponseStatusOK = naught;
 
 + (void)initialize {
   __WebObjectsResponseStatusOK = [[WebObjectsResponseStatus alloc] initWithCode:WebObjectsResponseStatusCodeOK reasonPhrase:WebObjectsResponseStatusReasonPhraseOK];
+  __WebObjectsResponseStatusBadRequest = [[WebObjectsResponseStatus alloc] initWithCode:WebObjectsResponseStatusCodeBadRequest reasonPhrase:WebObjectsResponseStatusReasonPhraseBadRequest];
 }
 
 - (WebObjectsResponseStatusKind)kind {

@@ -39,6 +39,10 @@ C_ASSUME_NONNULL_BEGIN
  *
  * - ``OK``
  *
+ * ### Client error responses
+ *
+ * - ``badRequest``
+ *
  * ### Creating a response status
  *
  * - ``initWithCode:reasonPhrase:``
@@ -60,6 +64,13 @@ C_ASSUME_NONNULL_BEGIN
  * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
  */
 @property (class, nonatomic, strong, nonnull, readonly) WebObjectsResponseStatus* OK;
+
+/**
+ * 400 Bad Request
+ *
+ * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
+ */
+@property (class, nonatomic, strong, nonnull, readonly) WebObjectsResponseStatus* badRequest;
 
 /**
  * The 3-digit status code.
