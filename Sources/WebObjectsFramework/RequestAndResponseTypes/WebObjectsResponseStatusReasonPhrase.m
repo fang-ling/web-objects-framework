@@ -24,4 +24,6 @@ WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseO
 
 WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseBadRequest = @"Bad Request";
 
+WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseNotFound = @"Not Found";
+
 C_ASSUME_NONNULL_END
