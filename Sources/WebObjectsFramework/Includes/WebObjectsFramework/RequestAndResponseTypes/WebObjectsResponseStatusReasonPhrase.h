@@ -34,6 +34,10 @@ C_ASSUME_NONNULL_BEGIN
  * ### Successful responses
  *
  * - ``WebObjectsResponseStatusReasonPhraseOK``
+ *
+ * ### Client error responses
+ *
+ * - ``WebObjectsResponseStatusReasonPhraseBadRequest``
  */
 typedef FoundationString* WebObjectsResponseStatusReasonPhrase FOUNDATION_TYPED_ENUM;
 
@@ -43,6 +47,13 @@ typedef FoundationString* WebObjectsResponseStatusReasonPhrase FOUNDATION_TYPED_
  * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
  */
 extern WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseOK;
+
+/**
+ * 400 Bad Request
+ *
+ * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
+ */
+extern WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseBadRequest;
 
 C_ASSUME_NONNULL_END
 

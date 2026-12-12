@@ -22,4 +22,6 @@ C_ASSUME_NONNULL_BEGIN
 
 WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseOK = @"OK";
 
+WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseBadRequest = @"Bad Request";
+
 C_ASSUME_NONNULL_END
