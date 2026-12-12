@@ -40,6 +40,10 @@ C_ASSUME_NONNULL_BEGIN
  * - ``date``
  * - ``trailer``
  * - ``transferEncoding``
+ *
+ * ### Comparing header field names
+ *
+ * - ``isEqualToHeaderFieldName:``
  */
 @interface WebObjectsHeaderFieldName: ObjectiveCObject
 
@@ -107,26 +111,26 @@ C_ASSUME_NONNULL_BEGIN
 @property (nonatomic, copy, nonnull, readonly) FoundationString* rawName;
 
 /**
- * Create an HTTP field name from a string.
+ * Create a header field name from a string.
  *
  * Returns ``ObjectiveCFramework/naught-macro`` if the name contains invalid characters defined in [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html#name-field-names).
  *
- * - Parameter name: The name of the field. It can be accessed from the ``rawName`` property.
+ * - Parameter name: The name of the header field. It can be accessed from the ``rawName`` property.
  */
 - (nullable instancetype)initWithName:(FoundationString*)name;
 
 /**
- * Returns a Boolean value that indicates whether a given field name is equal to the receiver by comparing the ``canonicalName``.
+ * Returns a Boolean value that indicates whether a given header field name is equal to the receiver by comparing the ``canonicalName``.
  *
  * ### Special Considerations
  *
- * When you know both objects are field names, this method is a faster way to check equality.
+ * When you know both objects are header field names, this method is a faster way to check equality.
  *
- * - Parameter fieldName: The field name with which to compare the receiver.
+ * - Parameter headerFieldName: The header field name with which to compare the receiver.
  *
- * - Returns: ``CFramework/yes-macro`` if `fieldName` is equivalent to the receiver, otherwise ``CFramework/no-macro``.
+ * - Returns: ``CFramework/yes-macro`` if `headerFieldName` is equivalent to the receiver, otherwise ``CFramework/no-macro``.
  */
-- (CBoolean)isEqualToFieldName:(WebObjectsHeaderFieldName*)fieldName;
+- (CBoolean)isEqualToHeaderFieldName:(WebObjectsHeaderFieldName*)headerFieldName;
 
 @end
 

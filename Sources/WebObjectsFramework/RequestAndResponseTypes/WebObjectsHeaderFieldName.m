@@ -145,8 +145,8 @@ static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameTransferEncoding = 
   return self;
 }
 
-- (CBoolean)isEqualToFieldName:(WebObjectsHeaderFieldName*)fieldName {
-  return [self.canonicalName isEqualToString:fieldName.canonicalName];
+- (CBoolean)isEqualToHeaderFieldName:(WebObjectsHeaderFieldName*)headerFieldName {
+  return [self.canonicalName isEqualToString:headerFieldName.canonicalName];
 }
 
 - (CBoolean)isEqual:(ObjectiveCAnyObject)object {
@@ -154,7 +154,7 @@ static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameTransferEncoding = 
     return no;
   }
 
-  return [self isEqualToFieldName:object];
+  return [self isEqualToHeaderFieldName:object];
 }
 
 @end
