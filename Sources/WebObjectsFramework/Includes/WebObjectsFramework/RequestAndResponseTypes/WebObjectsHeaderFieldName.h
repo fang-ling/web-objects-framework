@@ -37,9 +37,19 @@ C_ASSUME_NONNULL_BEGIN
  * - ``connection``
  * - ``contentLength``
  * - ``contentType``
+ * - ``cookie``
  * - ``date``
  * - ``trailer``
  * - ``transferEncoding``
+ *
+ * ### Creating a header field name
+ *
+ * - ``initWithName:``
+ *
+ * ### Inspecting a header field name
+ *
+ * - ``canonicalName``
+ * - ``rawName``
  *
  * ### Comparing header field names
  *
@@ -73,7 +83,7 @@ C_ASSUME_NONNULL_BEGIN
 /**
  * An HTTP cookie previously sent by the server with Set-Cookie.
  *
- * See https://www.rfc-editor.org/rfc/rfc6265.html.
+ * See [RFC 6265](https://www.rfc-editor.org/rfc/rfc6265.html).
  */
 @property (class, nonatomic, strong, nonnull, readonly) WebObjectsHeaderFieldName* cookie;
 
