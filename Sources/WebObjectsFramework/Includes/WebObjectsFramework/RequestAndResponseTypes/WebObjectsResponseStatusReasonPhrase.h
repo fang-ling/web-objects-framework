@@ -28,8 +28,21 @@ C_ASSUME_NONNULL_BEGIN
  * The response status reason phrase.
  *
  * ISO Latin 1 encoding should be used to serialize and deserialize this type.
+ *
+ * ## Topics
+ *
+ * ### Successful responses
+ *
+ * - ``WebObjectsResponseStatusReasonPhraseOK``
  */
 typedef FoundationString* WebObjectsResponseStatusReasonPhrase FOUNDATION_TYPED_ENUM;
+
+/**
+ * 200 OK
+ *
+ * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
+ */
+extern WebObjectsResponseStatusReasonPhrase const WebObjectsResponseStatusReasonPhraseOK;
 
 C_ASSUME_NONNULL_END
 
