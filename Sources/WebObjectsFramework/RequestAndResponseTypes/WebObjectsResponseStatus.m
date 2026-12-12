@@ -42,6 +42,8 @@ static WebObjectsResponseStatus* __WebObjectsResponseStatusNotImplemented = naug
 
 static WebObjectsResponseStatus* __WebObjectsResponseStatusServiceUnavailable = naught;
 
+static WebObjectsResponseStatus* __WebObjectsResponseStatusHTTPVersionNotSupported = naught;
+
 @interface WebObjectsResponseStatus ()
 
 @property (nonatomic, assign, readwrite) WebObjectsResponseStatusCode code;
@@ -90,6 +92,10 @@ static WebObjectsResponseStatus* __WebObjectsResponseStatusServiceUnavailable = 
 
 + (WebObjectsResponseStatus*)serviceUnavailable {
   return __WebObjectsResponseStatusServiceUnavailable;
+}
+
++ (WebObjectsResponseStatus*)HTTPVersionNotSupported {
+  return __WebObjectsResponseStatusHTTPVersionNotSupported;
 }
 
 + (CBoolean)__isValidReasonPhrase:(FoundationString*)reasonPhrase OBJECTIVE_C_DIRECT_METHOD {
@@ -163,6 +169,8 @@ static WebObjectsResponseStatus* __WebObjectsResponseStatusServiceUnavailable = 
   __WebObjectsResponseStatusNotImplemented = [[WebObjectsResponseStatus alloc] initWithCode:WebObjectsResponseStatusCodeNotImplemented reasonPhrase:WebObjectsResponseStatusReasonPhraseNotImplemented];
   __WebObjectsResponseStatusServiceUnavailable = [[WebObjectsResponseStatus alloc] initWithCode:WebObjectsResponseStatusCodeServiceUnavailable
                                                                                    reasonPhrase:WebObjectsResponseStatusReasonPhraseServiceUnavailable];
+  __WebObjectsResponseStatusHTTPVersionNotSupported = [[WebObjectsResponseStatus alloc] initWithCode:WebObjectsResponseStatusCodeHTTPVersionNotSupported
+                                                                                        reasonPhrase:WebObjectsResponseStatusReasonPhraseHTTPVersionNotSupported];
 }
 
 - (WebObjectsResponseStatusKind)kind {
