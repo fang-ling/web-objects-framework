@@ -8,5 +8,5 @@ An object-oriented environment for developing and deploying HTTP server applicat
 
 - ``WebObjectsFramework/WebObjectsHeaderField``
 - ``WebObjectsFramework/WebObjectsHeaderFields``
-- ``WebObjectsFramework/WebObjectsRequestMethod``
+- ``WebObjectsFramework/WebObjectsRequest``
 - ``WebObjectsFramework/WebObjectsResponseStatus``
