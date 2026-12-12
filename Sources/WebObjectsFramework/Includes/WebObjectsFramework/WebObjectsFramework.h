@@ -19,6 +19,9 @@
 #ifndef WEB_OBJECTS_FRAMEWORK_H
 #define WEB_OBJECTS_FRAMEWORK_H
 
+#import <WebObjectsFramework/Actions/WebObjectsAction.h>
+#import <WebObjectsFramework/Actions/WebObjectsActionHandler.h>
+
 #import <WebObjectsFramework/RequestAndResponseTypes/WebObjectsHeaderField.h>
 #import <WebObjectsFramework/RequestAndResponseTypes/WebObjectsHeaderFieldName.h>
 #import <WebObjectsFramework/RequestAndResponseTypes/WebObjectsHeaderFields.h>
