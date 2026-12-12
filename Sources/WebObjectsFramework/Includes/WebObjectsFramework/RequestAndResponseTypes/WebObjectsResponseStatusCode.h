@@ -49,6 +49,7 @@ C_ASSUME_NONNULL_BEGIN
  *
  * - ``WebObjectsResponseStatusCodeInternalServerError``
  * - ``WebObjectsResponseStatusCodeNotImplemented``
+ * - ``WebObjectsResponseStatusCodeServiceUnavailable``
  * - ``WebObjectsResponseStatusCodeHTTPVersionNotSupported``
  * - ``WebObjectsResponseStatusCodeNetworkAuthenticationRequired``
  */
@@ -117,6 +118,13 @@ typedef FOUNDATION_ENUM(CInteger, WebObjectsResponseStatusCode) {
    * The server either does not recognize the request method, or it lacks the ability to fulfill the request. Usually this implies future availability (e.g., a new feature of a web-service API).
    */
   WebObjectsResponseStatusCodeNotImplemented = 501,
+
+  /**
+   * 503 Service Unavailable
+   *
+   * The server cannot handle the request (because it is overloaded or down for maintenance). Generally, this is a temporary state.
+   */
+  WebObjectsResponseStatusCodeServiceUnavailable = 503,
 
   /**
    * 505 HTTP Version Not Supported
