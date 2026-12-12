@@ -23,5 +23,6 @@
 #import <WebObjectsFramework/RequestAndResponseTypes/WebObjectsRequestMethod.h>
 #import <WebObjectsFramework/RequestAndResponseTypes/WebObjectsResponseStatusCode.h>
 #import <WebObjectsFramework/RequestAndResponseTypes/WebObjectsResponseStatusKind.h>
+#import <WebObjectsFramework/RequestAndResponseTypes/WebObjectsResponseStatusReasonPhrase.h>
 
 #endif
