@@ -26,6 +26,8 @@ static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameCookie = naught;
 
 static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameDate = naught;
 
+static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameTrailer = naught;
+
 @interface WebObjectsHeaderFieldName ()
 
 @property (nonatomic, copy, nonnull, readwrite) FoundationString* canonicalName;
@@ -44,9 +46,14 @@ static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameDate = naught;
   return __WebObjectsHeaderFieldNameDate;
 }
 
++ (WebObjectsHeaderFieldName*)trailer {
+  return __WebObjectsHeaderFieldNameTrailer;
+}
+
 + (void)initialize {
   __WebObjectsHeaderFieldNameCookie = [[WebObjectsHeaderFieldName alloc] __initWithRawName:@"Cookie" canonicalName:@"cookie"];
   __WebObjectsHeaderFieldNameDate = [[WebObjectsHeaderFieldName alloc] __initWithRawName:@"Date" canonicalName:@"date"];
+  __WebObjectsHeaderFieldNameTrailer = [[WebObjectsHeaderFieldName alloc] __initWithRawName:@"Trailer" canonicalName:@"trailer"];
 }
 
 - (instancetype)__initWithRawName:(FoundationString*)rawName canonicalName:(FoundationString*)canonicalName OBJECTIVE_C_DIRECT_METHOD {

@@ -32,9 +32,10 @@ C_ASSUME_NONNULL_BEGIN
  *
  * ## Topics
  *
- * ### Standard header fields
+ * ### Standard header field names
  *
  * - ``date``
+ * - ``trailer``
  */
 @interface WebObjectsHeaderFieldName: ObjectiveCObject
 
@@ -51,6 +52,13 @@ C_ASSUME_NONNULL_BEGIN
  * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
  */
 @property (class, nonatomic, strong, nonnull, readonly) WebObjectsHeaderFieldName* date;
+
+/**
+ * The Trailer general field value indicates that the given set of header fields is present in the trailer of a message encoded with chunked transfer coding.
+ *
+ * See [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html).
+ */
+@property (class, nonatomic, strong, nonnull, readonly) WebObjectsHeaderFieldName* trailer;
 
 /**
  * The lowercased canonical name of the field used for hashing and comparison.
