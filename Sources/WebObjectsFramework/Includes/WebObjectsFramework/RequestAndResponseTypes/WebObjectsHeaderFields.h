@@ -42,6 +42,10 @@ C_ASSUME_NONNULL_BEGIN
  *
  * - ``init``
  *
+ * ### Inspecting a collection of header fields
+ *
+ * - ``count``
+ *
  * ### Accessing names and values
  *
  * - ``objectForKeyedSubscript:``
@@ -58,6 +62,11 @@ C_ASSUME_NONNULL_BEGIN
  * - ``countByEnumeratingWithState:objects:count:``
  */
 @interface WebObjectsHeaderFields: ObjectiveCObject <FoundationFastEnumeration>
+
+/**
+ * The number of pairs in the collection.
+ */
+@property (nonatomic, assign, readonly) CInteger count;
 
 /**
  * Create an empty list of header fields.

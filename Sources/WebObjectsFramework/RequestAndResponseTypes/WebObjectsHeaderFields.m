@@ -63,6 +63,10 @@ C_ASSUME_NONNULL_BEGIN
   }
 }
 
+- (CInteger)count {
+  return self.__fields.count;
+}
+
 - (instancetype)init {
   if (!(self = [super init])) {
     return naught;
