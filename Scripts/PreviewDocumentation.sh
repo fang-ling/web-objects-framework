@@ -27,9 +27,18 @@ DOCC=$([[ "$(uname -s)" == "Darwin" ]] && echo "xcrun docc" || echo "docc")
 
 FRAMEWORK_NAME="WebObjectsFramework"
 HEADERS=(
+  Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/Actions/WebObjectsAction.h
+  Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/Actions/WebObjectsActionHandler.h
+  Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/RequestAndResponseTypes/WebObjectsHeaderField.h
   Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/RequestAndResponseTypes/WebObjectsHeaderFieldName.h
+  Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/RequestAndResponseTypes/WebObjectsHeaderFields.h
   Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/RequestAndResponseTypes/WebObjectsRequestMethod.h
+  Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/RequestAndResponseTypes/WebObjectsResponseStatus.h
   Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/RequestAndResponseTypes/WebObjectsResponseStatusCode.h
+  Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/RequestAndResponseTypes/WebObjectsResponseStatusKind.h
+  Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/RequestAndResponseTypes/WebObjectsResponseStatusReasonPhrase.h
+  Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/RequestsAndResponses/WebObjectsRequest.h
+  Sources/$FRAMEWORK_NAME/Includes/$FRAMEWORK_NAME/RequestsAndResponses/WebObjectsResponse.h
 )
 
 clang                                                               \

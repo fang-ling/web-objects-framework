@@ -4,8 +4,16 @@ An object-oriented environment for developing and deploying HTTP server applicat
 
 ## Topics
 
+### Actions
+
+- ``WebObjectsFramework/WebObjectsAction``
+
 ### Request and Response Types
 
-- ``WebObjectsFramework/WebObjectsHeaderFieldName``
-- ``WebObjectsFramework/WebObjectsRequestMethod``
-- ``WebObjectsFramework/WebObjectsResponseStatusCode``
+- ``WebObjectsFramework/WebObjectsHeaderField``
+- ``WebObjectsFramework/WebObjectsHeaderFields``
+
+### Requests and Responses
+
+- ``WebObjectsFramework/WebObjectsRequest``
+- ``WebObjectsFramework/WebObjectsResponse``

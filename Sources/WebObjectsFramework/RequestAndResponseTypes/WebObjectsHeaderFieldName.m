@@ -22,7 +22,21 @@
 
 C_ASSUME_NONNULL_BEGIN
 
+static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameConnection = naught;
+
+static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameContentLength = naught;
+
+static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameContentType = naught;
+
 static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameCookie = naught;
+
+static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameDate = naught;
+
+static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameServer = naught;
+
+static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameTrailer = naught;
+
+static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameTransferEncoding = naught;
 
 @interface WebObjectsHeaderFieldName ()
 
@@ -34,12 +48,47 @@ static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameCookie = naught;
 
 @implementation WebObjectsHeaderFieldName
 
++ (WebObjectsHeaderFieldName*)connection {
+  return __WebObjectsHeaderFieldNameConnection;
+}
+
++ (WebObjectsHeaderFieldName*)contentLength {
+  return __WebObjectsHeaderFieldNameContentLength;
+}
+
++ (WebObjectsHeaderFieldName*)contentType {
+  return __WebObjectsHeaderFieldNameContentType;
+}
+
 + (WebObjectsHeaderFieldName*)cookie {
   return __WebObjectsHeaderFieldNameCookie;
 }
 
++ (WebObjectsHeaderFieldName*)date {
+  return __WebObjectsHeaderFieldNameDate;
+}
+
++ (WebObjectsHeaderFieldName*)server {
+  return __WebObjectsHeaderFieldNameServer;
+}
+
++ (WebObjectsHeaderFieldName*)trailer {
+  return __WebObjectsHeaderFieldNameTrailer;
+}
+
++ (WebObjectsHeaderFieldName*)transferEncoding {
+  return __WebObjectsHeaderFieldNameTransferEncoding;
+}
+
 + (void)initialize {
+  __WebObjectsHeaderFieldNameConnection = [[WebObjectsHeaderFieldName alloc] __initWithRawName:@"Connection" canonicalName:@"connection"];
+  __WebObjectsHeaderFieldNameContentLength = [[WebObjectsHeaderFieldName alloc] __initWithRawName:@"Content-Length" canonicalName:@"content-length"];
+  __WebObjectsHeaderFieldNameContentType = [[WebObjectsHeaderFieldName alloc] __initWithRawName:@"Content-Type" canonicalName:@"content-type"];
   __WebObjectsHeaderFieldNameCookie = [[WebObjectsHeaderFieldName alloc] __initWithRawName:@"Cookie" canonicalName:@"cookie"];
+  __WebObjectsHeaderFieldNameDate = [[WebObjectsHeaderFieldName alloc] __initWithRawName:@"Date" canonicalName:@"date"];
+  __WebObjectsHeaderFieldNameServer = [[WebObjectsHeaderFieldName alloc] __initWithRawName:@"Server" canonicalName:@"server"];
+  __WebObjectsHeaderFieldNameTrailer = [[WebObjectsHeaderFieldName alloc] __initWithRawName:@"Trailer" canonicalName:@"trailer"];
+  __WebObjectsHeaderFieldNameTransferEncoding = [[WebObjectsHeaderFieldName alloc] __initWithRawName:@"Transfer-Encoding" canonicalName:@"transfer-encoding"];
 }
 
 - (instancetype)__initWithRawName:(FoundationString*)rawName canonicalName:(FoundationString*)canonicalName OBJECTIVE_C_DIRECT_METHOD {
@@ -103,8 +152,8 @@ static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameCookie = naught;
   return self;
 }
 
-- (CBoolean)isEqualToFieldName:(WebObjectsHeaderFieldName*)fieldName {
-  return [self.canonicalName isEqualToString:fieldName.canonicalName];
+- (CBoolean)isEqualToHeaderFieldName:(WebObjectsHeaderFieldName*)headerFieldName {
+  return [self.canonicalName isEqualToString:headerFieldName.canonicalName];
 }
 
 - (CBoolean)isEqual:(ObjectiveCAnyObject)object {
@@ -112,7 +161,7 @@ static WebObjectsHeaderFieldName* __WebObjectsHeaderFieldNameCookie = naught;
     return no;
   }
 
-  return [self isEqualToFieldName:object];
+  return [self isEqualToHeaderFieldName:object];
 }
 
 @end

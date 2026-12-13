@@ -42,13 +42,17 @@ C_ASSUME_NONNULL_BEGIN
  * ### Client error responses
  *
  * - ``WebObjectsResponseStatusCodeBadRequest``
+ * - ``WebObjectsResponseStatusCodeNotFound``
+ * - ``WebObjectsResponseStatusCodeRequestTimeout``
  * - ``WebObjectsResponseStatusCodeContentTooLarge``
  * - ``WebObjectsResponseStatusCodeExpectationFailed``
+ * - ``WebObjectsResponseStatusCodeRequestHeaderFieldsTooLarge``
  *
  * ### Server error responses
  *
  * - ``WebObjectsResponseStatusCodeInternalServerError``
  * - ``WebObjectsResponseStatusCodeNotImplemented``
+ * - ``WebObjectsResponseStatusCodeServiceUnavailable``
  * - ``WebObjectsResponseStatusCodeHTTPVersionNotSupported``
  * - ``WebObjectsResponseStatusCodeNetworkAuthenticationRequired``
  */
@@ -91,6 +95,20 @@ typedef FOUNDATION_ENUM(CInteger, WebObjectsResponseStatusCode) {
   WebObjectsResponseStatusCodeBadRequest = 400,
 
   /**
+   * 404 Not Found
+   *
+   * The requested resource could not be found but may be available in the future. Subsequent requests by the client are permissible.
+   */
+  WebObjectsResponseStatusCodeNotFound = 404,
+
+  /**
+   * 408 Request Timeout
+   *
+   * The server timed out waiting for the request.
+   */
+  WebObjectsResponseStatusCodeRequestTimeout = 408,
+
+  /**
    * 413 Content Too Large
    *
    * The request is larger than the server is willing or able to process.
@@ -105,6 +123,13 @@ typedef FOUNDATION_ENUM(CInteger, WebObjectsResponseStatusCode) {
   WebObjectsResponseStatusCodeExpectationFailed = 417,
 
   /**
+   * 431 Request Header Fields Too Large
+   *
+   * The server is unwilling to process the request because either an individual header field, or all the header fields collectively, are too large.
+   */
+  WebObjectsResponseStatusCodeRequestHeaderFieldsTooLarge = 431,
+
+  /**
    * 500 Internal Server Error
    *
    * A generic error message, given when an unexpected condition was encountered and no more specific message is suitable.
@@ -117,6 +142,13 @@ typedef FOUNDATION_ENUM(CInteger, WebObjectsResponseStatusCode) {
    * The server either does not recognize the request method, or it lacks the ability to fulfill the request. Usually this implies future availability (e.g., a new feature of a web-service API).
    */
   WebObjectsResponseStatusCodeNotImplemented = 501,
+
+  /**
+   * 503 Service Unavailable
+   *
+   * The server cannot handle the request (because it is overloaded or down for maintenance). Generally, this is a temporary state.
+   */
+  WebObjectsResponseStatusCodeServiceUnavailable = 503,
 
   /**
    * 505 HTTP Version Not Supported
