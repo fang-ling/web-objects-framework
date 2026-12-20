@@ -22,6 +22,8 @@
 #import <WebObjectsFramework/Actions/WebObjectsAction.h>
 #import <WebObjectsFramework/Actions/WebObjectsActionHandler.h>
 
+#import <WebObjectsFramework/Core/WebObjectsByteBuffer.h>
+
 #import <WebObjectsFramework/RequestAndResponseTypes/WebObjectsHeaderField.h>
 #import <WebObjectsFramework/RequestAndResponseTypes/WebObjectsHeaderFieldName.h>
 #import <WebObjectsFramework/RequestAndResponseTypes/WebObjectsHeaderFields.h>
