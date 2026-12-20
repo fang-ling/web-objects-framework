@@ -8,6 +8,10 @@ An object-oriented environment for developing and deploying HTTP server applicat
 
 - ``WebObjectsFramework/WebObjectsAction``
 
+### Buffers and Files
+
+- ``WebObjectsFramework/WebObjectsByteBuffer``
+
 ### Request and Response Types
 
 - ``WebObjectsFramework/WebObjectsHeaderField``
